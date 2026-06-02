@@ -1,0 +1,23 @@
+{
+  "name": "Aegis_Study",
+  "version": "1.0.0",
+  "lockfileVersion": 3,
+  "requires": true,
+  "author": "",
+  "description": "Monorepo para el Asistente de Estudio con IA - Tesina de Grado",
+  "keywords": [],
+  "license": "MIT",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "packages": {},
+  "scripts": {
+    "backend:build": "npm run build --workspace=backend",
+    "backend:dev": "npm run dev --workspace=backend",
+    "frontend:android": "npm run android --workspace=frontend",
+    "frontend:ios": "npm run ios --workspace=frontend",
+    "frontend:start": "npm run start --workspace=frontend"
+  }
+}
